@@ -18,7 +18,17 @@ body {
 
 .hero {
     display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 400px;
+}
+
+
+.left-side {
+    display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
+    width: 300px;
 }
 
 .logo {
@@ -42,7 +52,10 @@ a{
 
 img {
     height: 200px;
-    width: auto;   
+    width: 200px;   
+    border-color: #3882f6;
+    border-style: solid;
+    border-radius: 5px;
 }
 
 .img-containter {
@@ -51,7 +64,11 @@ img {
 
 button {
     background-color: #3882f6;
-    color: #F9FAF8
+    color: #F9FAF8;
+    width: 80px;
+    padding: 10px;
+    border-radius: 5px;
+    border-style: none;
 }
 
 .info {
@@ -64,24 +81,56 @@ button {
 
 .card-container {
    display: flex;
-   justify-content: space-around;
+   justify-content: center;
    align-items: center;
-   gap: 8px;
+   gap: 32px;
    flex: 0 0 75%;
 
 }
 .card {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+   
+    width: 200px;
+    
 }
 .quote {
     background-color: #e5e7eb;
     font-size: 36px;
     font-weight: 300px;
     font-style: italic;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 150px;
+}
+
+.cta {
+    height: 300px;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-content: center;
 }
 
 .banner{
     background-color: #3882f6;
     color: #F9FAF8;
+   margin: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 700px;
+
+}
+
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
